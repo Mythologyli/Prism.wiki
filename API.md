@@ -59,7 +59,7 @@ Response (JSON):
 }
 ```
 
-+ Succuess:
++ Success:
 
 
 ```
